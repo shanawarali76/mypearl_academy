@@ -6,3 +6,7 @@ class ResPartner(models.Model):
 
     cnic = fields.Char(string="CNIC")
     is_student = fields.Boolean()
+
+    _cnic_unique = models.Constraint(
+        "UNIQUE(cnic)",
+        "This CNIC is already registered.",)
