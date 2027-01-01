@@ -8,6 +8,8 @@
                 <field name="start_date"/>
                 <field name="seats"/>
                 <field name="available_seats"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="fee"/>
                 <field name="state"/>
             </list>
         </field>
@@ -20,7 +22,11 @@
             <form>
                 <header>
                     <button name="action_confirm" type="object" string="Confirm"
-                            class="btn-primary" invisible="state != 'draft'"/>
+                            class="btn-primary" invisible="state != 'draft'"
+                            groups="pearl_academy.group_academy_coordinator"/>
+                    <button name="action_finish" type="object" string="Finish"
+                            class="btn-primary" invisible="state != 'confirmed'"
+                            groups="pearl_academy.group_academy_instructor"/>
                     <field name="state" widget="statusbar"/>
                 </header>
                 <sheet>
@@ -31,6 +37,8 @@
                         <field name="available_seats"/>
                         <field name="room"/>
                         <field name="instructor_id"/>
+                        <field name="currency_id" invisible="1"/>
+                        <field name="fee"/>
                     </group>
                     <notebook>
                         <page string="Students">

@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_academy_batch_instructor,batch instructor,academy.batch,group_academy_instructor,r,
+access_academy_batch_coordinator,batch coordinator,academy.batch,group_academy_coordinator,crud,
+access_academy_enrolment_instructor,enrolment instructor,academy.enrolment,group_academy_instructor,r,
+access_academy_enrolment_coordinator,enrolment coordinator,academy.enrolment,group_academy_coordinator,crud,
